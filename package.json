@@ -1,0 +1,44 @@
+{
+  "name" : "@storepress/get-plugin-data",
+  "author" : "StorePress",
+  "version" : "0.0.1",
+  "description" : "Parse WordPress plugin file headers — a Node port of get_plugin_data() with CLI auto-detection.",
+  "type" : "module",
+  "main" : "./src/index.js",
+  "exports" : {
+    "." : "./src/index.js"
+  },
+  "bin" : {
+    "get-plugin-data" : "./src/cli.js"
+  },
+  "files" : [
+    "src",
+    "README.md"
+  ],
+  "scripts" : {
+    "test" : "node --test test/index.test.js"
+  },
+  "engines" : {
+    "node" : ">=18.0.0"
+  },
+  "keywords" : [
+    "wordpress",
+    "plugin",
+    "header",
+    "metadata",
+    "get_plugin_data",
+    "storepress"
+  ],
+  "license" : "GPL-2.0-or-later",
+  "repository" : {
+    "type" : "git",
+    "url" : "git+https://github.com/EmranAhmed/storepress-get-plugin-data.git"
+  },
+  "bugs" : {
+    "url" : "https://github.com/EmranAhmed/storepress-get-plugin-data/issues"
+  },
+  "homepage" : "https://github.com/EmranAhmed/storepress-get-plugin-data#readme",
+  "publishConfig" : {
+    "access" : "public"
+  }
+}
